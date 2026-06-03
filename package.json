@@ -1,0 +1,39 @@
+{
+  "name": "shelbyspeegle-black",
+  "displayName": "shelbyspeegle Black",
+  "description": "Pitch-black dark theme on the Vercel (Geist) color palette. Personal build by shelbyspeegle, derived from One Hunter Vercel.",
+  "version": "1.0.0",
+  "publisher": "shelbyspeegle",
+  "license": "MIT",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "black",
+    "vercel",
+    "geist"
+  ],
+  "galleryBanner": {
+    "color": "#000000",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shelbyspeegle/shelbyspeegle-black.git"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "shelbyspeegle Black",
+        "uiTheme": "vs-dark",
+        "path": "./themes/shelbyspeegle-Black-color-theme.json"
+      }
+    ]
+  }
+}

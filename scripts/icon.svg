@@ -1,0 +1,12 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- shelbyspeegle Black: pitch-black field, Vercel triangle, Vercel-pink accent -->
+  <defs>
+    <linearGradient id="tri" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#DE2670"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="512" height="512" rx="96" fill="#000000"/>
+  <rect x="8" y="8" width="496" height="496" rx="90" fill="none" stroke="#333333" stroke-width="8"/>
+  <polygon points="256,128 392,376 120,376" fill="url(#tri)"/>
+</svg>

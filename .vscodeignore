@@ -1,0 +1,4 @@
+scripts/**
+.gitignore
+.vscode/**
+**/.DS_Store
