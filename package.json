@@ -25,7 +25,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/shelbyspeegle/shelbyspeegle-black.git"
+    "url": "https://github.com/shelbyspeegle/vscode-theme.git"
   },
   "contributes": {
     "themes": [
